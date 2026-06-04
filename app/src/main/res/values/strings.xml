@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RandomQuoteApp</string>
+    <string name="main_title">Random Quotes</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="quote_placeholder">Quote appears here</string>
+    <string name="author_placeholder">- Author</string>
+</resources>

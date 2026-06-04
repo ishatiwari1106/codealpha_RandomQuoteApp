@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Sophisticated Modern Palette -->
+    <color name="bg_start">#ECE9E6</color>
+    <color name="bg_end">#FFFFFF</color>
+
+    <color name="primary_accent">#6A11CB</color> <!-- Deep Purple -->
+    <color name="secondary_accent">#2575FC</color> <!-- Bright Blue -->
+
+    <color name="glass_white">#CCFFFFFF</color>
+    <color name="glass_stroke">#80FFFFFF</color>
+
+    <color name="text_main">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+
+    <color name="quote_mark_color">#206A11CB</color>
+
+    <!-- Compatibility Colors for the Current Layout -->
+    <color name="pastel_text_title">#6C5CE7</color>
+    <color name="pastel_card">#FFFFFF</color>
+    <color name="pastel_text_quote">#2F3542</color>
+    <color name="pastel_text_author">#57606F</color>
+    <color name="quote_highlight">#FFF9C4</color>
+    <color name="author_tag_bg">#DCEDC1</color>
+    <color name="bg_accent_circle">#E1F5FE</color>
+</resources>
